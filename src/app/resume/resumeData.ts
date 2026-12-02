@@ -3,7 +3,7 @@ export const resumeData = {
     name: 'Thomas Herrmann',
     title: 'Senior Software Engineer | Full-Stack & AI',
     summary:
-      'Senior software engineer (ex-Bloomberg, ex-Meta) and technical lead who architects full-stack systems and human-in-the-loop multi-agent LLM products (LangGraph, MCP, RAG, LLM evals). Led an AI-assisted migration workflow adopted by 20+ engineers; founded Bloomberg’s Web App Security Guild.',
+      'Senior software engineer (ex-Bloomberg, ex-Meta) and technical lead who architects full-stack systems and human-in-the-loop multi-agent LLM products. Led an AI-assisted migration workflow adopted by 20+ engineers; founded Bloomberg’s Web App Security Guild.',
     location: 'New York City',
     phone: '631-681-3233',
     email: 'tomherrmannd@gmail.com',
@@ -25,13 +25,13 @@ export const resumeData = {
       title: 'Senior Software Engineer',
       dates: '2023-2026',
       bullets: [
-        'Designed and rolled out an AI-assisted migration workflow (shared Cursor rules, skill files, human-in-the-loop PR review) that cut each migration from 1 month to 1 week, adopted by all 4 teams (20+ engineers) to move 9 sub-apps to micro-frontends.',
-        'Automated module decoupling, test writing, the React Query migration and PR creation for human review, using reusable repo-level skill files that enforce 80%+ test coverage, PII compliance and query caching strategies.',
-        'Architected Module Federation for the contracts portal (9 sub-apps), decoupling deployments for 4 teams and ending cross-team rollbacks.',
+        'Designed and rolled out an AI-assisted migration workflow (shared Cursor rules, reusable repo-level skill files, human-reviewed PRs) that automated module decoupling, test writing, the React Query migration and PR creation while enforcing 80%+ test coverage, PII compliance and query caching strategies, cutting each migration from 1 month to 1 week; adopted by all 4 teams (20+ engineers) to move 9 sub-apps to micro-frontends.',
+        'Introduced Module Federation for the contracts portal (9 sub-apps), decoupling deployments for 4 teams and ending cross-team rollbacks.',
         'Engineered backend RBAC and audit logging middleware for regulatory compliance, moving the org from open access to least-privilege.',
         'Led design and execution of a centralized secure attachment backend service, closing a critical unauthorized access risk for legal contracts.',
         'Developed the runtime environment and infrastructure for the Chromium-based Terminal browser, supporting 10,000+ unique applications for 325,000+ subscribers, and migrated it to a multi-process model, improving reliability, efficiency and security.',
         'Founded and chaired the Web Application Security Guild, authored the firm-wide “Web App Security Best Practices,” and ran a security on-call rotation for code audits and vulnerability assessments.',
+        'Partnered with project and product managers to fold security reviews into delivery plans.',
         'Served as the technical lead for web development, setting best practices, advocating for new technologies, and authoring documentation.',
       ],
     },
@@ -41,10 +41,11 @@ export const resumeData = {
       dates: '2022-2023',
       bullets: [
         'Owned the SafeChange Console, a dashboard for creating, updating, and monitoring canaries; led integration of Spec Doctor from a CLI.',
-        'Spearheaded migration from PHP/Hack to React/GraphQL, improving application performance and developer experience.',
+        'Collaborated with product customers and PMs to gather requirements, prioritize the roadmap, define features and resolve technical issues.',
+        'Spearheaded migration from PHP/Hack to React/GraphQL, improving application performance and simplifying the developer experience.',
         'Founded Configuration Products UX group to build a design system and component library, promoting consistency across internal apps.',
-        'Optimized C++ and Python API endpoints, improving data querying efficiency for internal dashboards.',
-        'Collaborated with product customers to gather requirements, define features and resolve technical issues; served in the on-call rotation.',
+        'Optimized C++ and Python API endpoints, streamlining data querying for internal dashboards.',
+        'Served on the Configuration Products on-call rotation, triaging and resolving production issues across version control, feature flagging, canary and safe-rollout infrastructure used company-wide.',
         'Mentored and trained new engineers, including bootcamp and intern hires, fostering a culture of knowledge-sharing and growth.',
       ],
     },
@@ -54,7 +55,7 @@ export const resumeData = {
       dates: '2021-2022',
       bullets: [
         'Built breadcrumbs navigation and a multi-selection feature with persistent state for search results in the modernized Unigraph dashboard.',
-        'Developed a scheduled backend job (PHP/Hack, Chronos) that securely ingests email and posts it to Workplace.',
+        'Delivered a scheduled backend job (PHP/Hack, Chronos) that securely ingests email and posts it to Workplace.',
       ],
     },
     {
@@ -62,7 +63,7 @@ export const resumeData = {
       title: 'Software Engineer',
       dates: '2020-2021',
       bullets: [
-        'Architected an internal reporting suite allowing sales teams to rapidly view ad campaign report data, accelerating sales workflows.',
+        'Created an internal reporting suite allowing sales teams to rapidly view ad campaign report data, accelerating sales workflows.',
         'Developed a library centralizing common components and boosting development efficiency across engineering teams.',
       ],
     },
@@ -71,7 +72,7 @@ export const resumeData = {
       title: 'Software Engineer',
       dates: '2019-2020',
       bullets: [
-        'Engineered GraphQL prototyping functionality to dynamically generate schemas and resolvers from databases and REST APIs.',
+        'Implemented GraphQL prototyping functionality to dynamically generate schemas and resolvers from databases and REST APIs.',
         'Managed a team of four engineers, leading daily standups and project management using agile methodology.',
       ],
     },
@@ -83,7 +84,7 @@ export const resumeData = {
       dates: '2025-Present',
       bullets: [
         'Shipped a production ticketing platform processing thousands of payments with idempotent webhooks, queued retries and order recovery.',
-        'Architected a multi-agent pipeline (Claude drafters, verifier agents) that publishes each event to external platforms with human approval.',
+        'Architected a multi-agent pipeline (Claude drafters, verifier agents) with approval-gated publishing of each event to external platforms.',
         'Designed a LangGraph agent that triages inquiries and executes end-to-end ticket refunds by interfacing with Stripe and headless CMS APIs.',
         'Launched a grounded research agent (cites only sources it fetched) that emails the team a daily brief on film news and press screenings.',
       ],
@@ -107,10 +108,6 @@ export const resumeData = {
     {
       institution: 'SUNY Purchase',
       degree: 'B.A. in Journalism',
-    },
-    {
-      institution: 'Certification',
-      degree: 'AWS Certified Cloud Practitioner',
     },
   ],
 };
